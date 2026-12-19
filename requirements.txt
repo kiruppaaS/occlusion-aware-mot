@@ -1,8 +1,8 @@
 streamlit
 ultralytics
 opencv-python-headless==4.10.0.84
-lap
-numpy
+lap>=0.5.12
+numpy<2
 pandas
 plotly
 Pillow
